@@ -1,0 +1,15 @@
+{
+  "slug": "LiSZ",
+  "name": "李书政",
+  "englishName": "LiSZ",
+  "wcaId": "2025LISH06",
+  "ccsId": "8700000000000003223",
+  "ccaId": "22220",
+  "oneId": "7925",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
