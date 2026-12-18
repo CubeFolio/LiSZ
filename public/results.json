@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-17T14:16:02.336Z",
+  "checkedAt": "2026-12-18T14:14:34.960Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -5101,7 +5101,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "131",
@@ -6280,18 +6280,5 @@
     ],
     "message": "已自动同步 52 场共 168 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": [
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
-    }
-  ]
+  "notices": []
 }
