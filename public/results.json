@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-22T14:18:31.686Z",
+  "checkedAt": "2026-12-23T14:19:49.438Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -5101,7 +5101,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "131",
