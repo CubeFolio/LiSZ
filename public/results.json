@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-28T14:25:18.517Z",
+  "checkedAt": "2026-12-29T20:54:38.768Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -1070,6 +1070,139 @@
       "position": null,
       "medals": [],
       "official": "https://ss.sxmfxh.com/#/comp?id=1726"
+    },
+    {
+      "id": "ccs-8713900000000019988",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "all_around",
+      "eventName": "多项全能",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 13252,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019925",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "ALL4_ODD",
+      "eventName": "多项全能异形",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": -1,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019881",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "skewb",
+      "eventName": "斜转",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 477,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019808",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "mirror",
+      "eventName": "三阶镜面",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": -1,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019729",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "pyram",
+      "eventName": "金字塔",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": -1,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019553",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "444",
+      "eventName": "四阶",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 3455,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
+    },
+    {
+      "id": "ccs-8713900000000019503",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+      "city": "湖南长沙灰汤华天城温泉度假酒店",
+      "country": "CN",
+      "date": "2026-08-14",
+      "event": "222",
+      "eventName": "二阶",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": -1,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000393/results"
     },
     {
       "id": "one-1725-42-r1",
@@ -5095,13 +5228,19 @@
         "name": "2025年中国魔方运动巡回赛系列活动（武汉站）-个人单项",
         "startDate": "2025-08-23",
         "endDate": "2025-08-24"
+      },
+      {
+        "id": "8710100000000000393",
+        "name": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
+        "startDate": "2026-08-14",
+        "endDate": "2026-08-16"
       }
     ],
-    "message": "已自动同步 2 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 9 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "131",
@@ -6288,6 +6427,10 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
     },
     {
       "type": "warn",
