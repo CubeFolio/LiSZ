@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-29T20:54:38.768Z",
+  "checkedAt": "2026-12-30T20:21:39.090Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -6427,6 +6427,10 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
     },
     {
       "type": "warn",
