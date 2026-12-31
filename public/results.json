@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-30T20:21:39.090Z",
+  "checkedAt": "2026-12-31T20:38:20.806Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -4499,6 +4499,25 @@
       "official": "https://ss.sxmfxh.com/#/comp?id=1422"
     },
     {
+      "id": "ccs-8713900000000004167",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动（武汉站）个人全能+团体",
+      "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
+      "country": "CN",
+      "date": "2025-08-24",
+      "event": "all_around",
+      "eventName": "多项全能",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 9132,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000217/results"
+    },
+    {
       "id": "ccs-8713000000000001082",
       "source": "CCS",
       "platform": "中国魔方运动数字平台",
@@ -5234,13 +5253,19 @@
         "name": "2026年中国魔方运动锦标赛（湖南长沙站）暨段级位积分赛",
         "startDate": "2026-08-14",
         "endDate": "2026-08-16"
+      },
+      {
+        "id": "8710100000000000217",
+        "name": "2025年中国魔方运动巡回赛系列活动（武汉站）个人全能+团体",
+        "startDate": "2025-08-24",
+        "endDate": "2025-08-24"
       }
     ],
-    "message": "已自动同步 9 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 10 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "131",
@@ -5252,84 +5277,21 @@
       }
     ],
     "calendar": {
-      "refreshedMonth": "2026-12",
-      "refreshedAt": "2026-12-15T17:07:39.465Z",
+      "refreshedMonth": "2027-01",
+      "refreshedAt": "2026-12-31T20:38:20.806Z",
       "upcoming": [
         {
-          "id": "227",
-          "name": "2026CCA龙岩师范附属小学校园赛",
-          "date": "2026-12-18",
-          "endDate": "2026-12-18",
+          "id": "243",
+          "name": "2026CCA无锡市积余实验学校魔方赛",
+          "date": "2026-12-30",
+          "endDate": "2026-12-30",
           "compStatus": 3
         },
         {
-          "id": "225",
-          "name": "2026CCA冬至智能魔方赛",
-          "date": "2026-12-19",
-          "endDate": "2026-12-20",
-          "compStatus": 3
-        },
-        {
-          "id": "222",
-          "name": "2026魔方段位认证赛（山东青岛站）No.17",
-          "date": "2026-12-19",
-          "endDate": "2026-12-19",
-          "compStatus": 3
-        },
-        {
-          "id": "217",
-          "name": "2026山东省第十一届魔方黄金联赛",
-          "date": "2026-12-19",
-          "endDate": "2026-12-19",
-          "compStatus": 3
-        },
-        {
-          "id": "228",
-          "name": "2026CCA成都魔方公开赛",
-          "date": "2026-12-20",
-          "endDate": "2026-12-20",
-          "compStatus": 3
-        },
-        {
-          "id": "241",
-          "name": "2026CCA龙岩市实验小学校园赛",
-          "date": "2026-12-23",
-          "endDate": "2026-12-23",
-          "compStatus": 3
-        },
-        {
-          "id": "230",
-          "name": "2026CCA合肥冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "218",
-          "name": "2026CCA肥城冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "207",
-          "name": "2026CCA北京冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "236",
-          "name": "2026成都大学魔方数独新生赛",
-          "date": "2026-12-27",
-          "endDate": "2026-12-27",
-          "compStatus": 3
-        },
-        {
-          "id": "235",
-          "name": "2026CCA长沙冬季魔方赛",
-          "date": "2026-12-27",
-          "endDate": "2026-12-27",
+          "id": "244",
+          "name": "2027成都跨年魔方赛",
+          "date": "2026-12-31",
+          "endDate": "2027-01-01",
           "compStatus": 3
         },
         {
@@ -5347,6 +5309,27 @@
           "compStatus": 3
         },
         {
+          "id": "240",
+          "name": "2027CCA烟台新年魔方赛",
+          "date": "2027-01-02",
+          "endDate": "2027-01-02",
+          "compStatus": 3
+        },
+        {
+          "id": "234",
+          "name": "2027CCA小寒智能魔方赛",
+          "date": "2027-01-02",
+          "endDate": "2027-01-03",
+          "compStatus": 3
+        },
+        {
+          "id": "239",
+          "name": "2027CCA杭州新年魔方赛",
+          "date": "2027-01-09",
+          "endDate": "2027-01-09",
+          "compStatus": 3
+        },
+        {
           "id": "237",
           "name": "2027CCA慈溪魔方公开赛",
           "date": "2027-01-09",
@@ -5361,9 +5344,30 @@
           "compStatus": 3
         },
         {
+          "id": "246",
+          "name": "2027CCA上海新年魔方赛",
+          "date": "2027-01-23",
+          "endDate": "2027-01-23",
+          "compStatus": 3
+        },
+        {
+          "id": "242",
+          "name": "2027CCA菏泽新年魔方赛",
+          "date": "2027-01-23",
+          "endDate": "2027-01-23",
+          "compStatus": 3
+        },
+        {
           "id": "223",
           "name": "2027CCA秦皇岛新年魔方赛",
           "date": "2027-01-23",
+          "endDate": "2027-01-24",
+          "compStatus": 3
+        },
+        {
+          "id": "247",
+          "name": "2027CCA上海中学生魔方赛",
+          "date": "2027-01-24",
           "endDate": "2027-01-24",
           "compStatus": 3
         }
@@ -6431,14 +6435,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
