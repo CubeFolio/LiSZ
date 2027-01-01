@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-31T20:38:20.806Z",
+  "checkedAt": "2027-01-01T00:43:59.836Z",
   "profile": {
     "name": "李书政",
     "englishName": "LiSZ",
@@ -5278,7 +5278,7 @@
     ],
     "calendar": {
       "refreshedMonth": "2027-01",
-      "refreshedAt": "2026-12-31T20:38:20.806Z",
+      "refreshedAt": "2027-01-01T00:43:59.836Z",
       "upcoming": [
         {
           "id": "243",
@@ -6426,15 +6426,15 @@
   "notices": [
     {
       "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
       "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
